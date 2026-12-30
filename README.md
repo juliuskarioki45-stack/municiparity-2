@@ -1,3 +1,27 @@
+# Julius Kamochu Karioki — Project Portfolio
+
+Computer Science diploma candidate (awaiting graduation) based in Naivasha, Kenya.
+
+I build practical, database-driven digital solutions and am interested in web development, PHP/MySQL, ICT support, AI data annotation, research assistance, and remote freelance opportunities.
+
+- **Email:** juliuskarioki45@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/julius-karioki-5963723a1/
+- **GitHub:** https://github.com/juliuskarioki45-stack
+
+## Selected work
+
+- **Municipality Project Management System** — this repository; a Next.js and Supabase application concept for project planning, procurement, budgets, monitoring, reporting, and administration.
+- **GatherWell Church Platform** — https://github.com/juliuskarioki45-stack/gatherwell-church-platform; an early-stage church platform foundation using Next.js, TypeScript, and Supabase.
+- **Smart AgroConnect** — an academic digital marketplace project connecting farmers, buyers, and transporters, developed with PHP, MySQL, HTML, CSS, and JavaScript.
+
+> Project descriptions reflect development work and repository documentation. Features and deployment status should be verified before use in production.
+
+## Core technologies
+
+HTML • CSS • JavaScript • PHP • MySQL • Next.js • TypeScript • Supabase • Firebase (exposure) • GitHub
+
+---
+
 # Municipality Project Management System
 
 A Next.js and Supabase application for managing municipality development projects,
