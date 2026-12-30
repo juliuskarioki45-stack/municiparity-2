@@ -4,7 +4,6 @@ Computer Science diploma candidate (awaiting graduation) based in Naivasha, Keny
 
 I build practical, database-driven digital solutions and am interested in web development, PHP/MySQL, ICT support, AI data annotation, research assistance, and remote freelance opportunities.
 
-- **Email:** juliuskarioki45@gmail.com
 - **LinkedIn:** https://www.linkedin.com/in/julius-karioki-5963723a1/
 - **GitHub:** https://github.com/juliuskarioki45-stack
 
